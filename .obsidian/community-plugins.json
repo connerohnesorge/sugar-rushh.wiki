@@ -1,5 +1,6 @@
 [
   "vim-toggle",
   "wikilinks-to-mdlinks-obsidian",
-  "sugar-rush"
+  "sugar-rush",
+  "hot-reload"
 ]

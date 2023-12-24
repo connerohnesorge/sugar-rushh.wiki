@@ -1,9 +1,9 @@
-# Development
+#### Development
 
 
-## Development Vault
+## Development Vaujkjk
 
-The Github Wiki houses the obsidian vault usally used for development. 
+The Github Wiki houses the obsidian vault usually used for development. 
 
 One can download this vault with the following command: 
 ```shell 

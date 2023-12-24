@@ -4,47 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "bfe59fa165b49154",
+        "id": "27830e19a5bd851e",
         "type": "tabs",
         "children": [
           {
-            "id": "13217adf394b6d12",
+            "id": "e794161e34c6461d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Development.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "46721e103c4fe2f2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Testing.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "412801f40973556b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Development Vault.md",
+                "file": "root.sugar",
                 "mode": "source",
                 "source": false
               }
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -110,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Development Vault.md",
+                "file": "root.sugar",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Development Vault.md",
+                "file": "root.sugar",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Development Vault.md"
+                "file": "root.sugar"
               }
             }
           }
@@ -168,22 +143,47 @@
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "sugar-rush:Sugar Rush": false
+      "command-palette:Open command palette": false
     }
   },
-  "active": "412801f40973556b",
+  "active": "e794161e34c6461d",
   "lastOpenFiles": [
+    "Settings/Sort-Files.md",
+    "Settings/Show-Hidden-Files.md",
+    "Settings/Decorator-Views.md",
+    "Settings/Decorators-Views.md",
+    "Settings",
+    "Development/a/aa/aa.sugar",
+    "Development/Development.sugar",
+    "adsf.md",
+    "root.sugar",
+    "Home.md",
+    "Introduction.md",
+    "Development/Testing.md",
+    "Development/Development.md",
+    "Development/a/aa/asdfasd.md",
+    "Pipfile",
+    "Details/Increment-Map.md",
+    "Development/a/aa/[object Object]",
+    "Sugar",
+    "Development/-.sugar",
+    "Untitled.canvas",
+    "Development Vault.md",
+    "Sugar/-.sugar",
+    "Sugar/-.sugaradsfadsj.md",
+    "Sugar/Development.sugar",
+    "Plugins/Sharing A Plugin.md",
+    "Sugar/Plugins.sugaradsfadsj.md",
+    "Plugins/Starting A Plugin.md",
+    "Plugins/Developing A Plugin.md",
+    "Sugar/Development.sugar.md",
+    "Sugar/Plugins.sugar.md",
+    "Sugar/Details.sugar.md",
+    "Details/Leader-Commands.md",
+    "Sugar/asdfasd.md.sugar.md",
+    "Sugar/Sugar.sugar.md",
     "Development.md",
     "Develop Commands.md",
-    "Development Vault.md",
-    "Testing.md",
-    "Details/Leader-Commands.md",
-    "Details/Increment-Map.md",
-    "Increment-Map.md",
-    "Details",
-    "Leader-Commands.md",
-    "Home.md",
-    "Introduction.md"
+    "Testing.md"
   ]
 }
